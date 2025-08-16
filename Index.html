@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil - UniVan</title>
+  <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#161122]" style='font-family: "Space Grotesk", "Noto Sans", sans-serif;'>
+
+  <!-- Contenedor 1 -->
+  <div class="flex flex-col min-h-screen">
+
+    <!-- NAVBAR -->
+    <header class="flex items-center justify-between border-b border-[#2f2447] px-10 py-3">
+      <!-- Logo -->
+      <div class="flex items-center gap-4 text-white">
+        <div class="size-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2.25l7.5 3v5.34c0 5.1-3.28 9.7-7.5 11.16-4.22-1.46-7.5-6.06-7.5-11.16V5.25L12 2.25z" />
+          </svg>
+        </div>
+        <h2 class="text-lg font-bold text-white tracking-tight">UniVan</h2>
+      </div>
+
+      <!-- Notificación -->
+      <div class="flex justify-end">
+        <button class="flex items-center justify-center h-10 px-2.5 bg-[#2f2447] text-white text-sm font-bold rounded-lg hover:bg-[#3b2f5e] transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+            <path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- PERFIL -->
+    <main class="flex flex-1 justify-center px-4 sm:px-10 md:px-20 lg:px-40 py-5">
+      <div class="w-full max-w-[960px]">
+        <div class="flex flex-col items-center gap-4">
+
+          <!-- Imagen -->
+          <div class="bg-center bg-no-repeat bg-cover rounded-full w-32 h-32 sm:w-36 sm:h-36"
+               style="background-image: url('https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGVyZmlsJTIwZGUlMjBob21icmV8ZW58MHx8MHx8fDA%3D');">
+          </div>
+
+          <!-- Nombre e ID -->
+          <div class="text-center">
+            <p class="text-xl sm:text-2xl font-bold text-white">Alex Rodriguez</p>
+            <p class="text-sm sm:text-base text-[#a393c8]">Driver ID: 123456</p>
+          </div>
+
+          <!-- Botón -->
+          <button class="mt-4 px-4 py-2 bg-[#2f2447] text-white text-sm rounded-md hover:bg-[#3b2f5e] transition-colors">
+            Ver perfil
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!--  SECCIONES -->
+    <section class="space-y-6 px-4 pb-10">
+
+      <!-- Profile -->
+      <div>
+        <h2 class="text-white text-[22px] font-bold pt-5 pb-3">Profile</h2>
+        <div class="flex items-center justify-between bg-[#161122] px-4 py-2 min-h-[72px] rounded-md">
+          <div class="flex items-center gap-4">
+            <div class="bg-[#2f2447] text-white size-12 rounded-lg flex items-center justify-center">
+
+
+              <!-- Icono-->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256">
+                <path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-white font-medium">Profile Information</p>
+              <p class="text-sm text-[#a393c8]">Edit your profile information</p>
+            </div>
+          </div>
+          <div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256" class="text-white">
+              <path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <!-- Vehicle -->
+<div>
+  <h2 class="text-white text-[22px] font-bold pt-5 pb-3">Vehicle</h2>
+  <div class="flex items-center justify-between bg-[#161122] px-4 py-2 min-h-[72px] rounded-md">
+    <div class="flex items-center gap-4">
+      <div class="bg-[#2f2447] text-white size-12 rounded-lg flex items-center justify-center">
+        <!--imagen -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256">
+          <path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+                <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Availability</h2>
+            <div class="flex items-center gap-4 bg-[#161122] px-4 min-h-[72px] py-2 justify-between">
+              <div class="flex items-center gap-4">
+                <div class="text-white flex items-center justify-center rounded-lg bg-[#2f2447] shrink-0 size-12" data-icon="Calendar" data-size="24px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-96-88v64a8,8,0,0,1-16,0V132.94l-4.42,2.22a8,8,0,0,1-7.16-14.32l16-8A8,8,0,0,1,112,120Zm59.16,30.45L152,176h16a8,8,0,0,1,0,16H136a8,8,0,0,1-6.4-12.8l28.78-38.37A8,8,0,1,0,145.07,132a8,8,0,1,1-13.85-8A24,24,0,0,1,176,136,23.76,23.76,0,0,1,171.16,150.45Z"
+                    ></path>
+                  </svg>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p class="text-white text-base font-medium leading-normal line-clamp-1">Schedule &amp; Routes</p>
+                  <p class="text-[#a393c8] text-sm font-normal leading-normal line-clamp-2">Manage your schedule and routes</p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <div class="text-white flex size-7 items-center justify-center" data-icon="CaretRight" data-size="24px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+                <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Documents</h2>
+            <div class="flex items-center gap-4 bg-[#161122] px-4 min-h-[72px] py-2 justify-between">
+              <div class="flex items-center gap-4">
+                <div class="text-white flex items-center justify-center rounded-lg bg-[#2f2447] shrink-0 size-12" data-icon="File" data-size="24px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"
+                    ></path>
+                  </svg>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p class="text-white text-base font-medium leading-normal line-clamp-1">Documents</p>
+                  <p class="text-[#a393c8] text-sm font-normal leading-normal line-clamp-2">Manage your documents</p>
+                </div>
+              </div>
+
+              
+              <div class="shrink-0">
+                <div class="text-white flex size-7 items-center justify-center" data-icon="CaretRight" data-size="24px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+             </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+
+
